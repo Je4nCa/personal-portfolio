@@ -8,12 +8,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Jean Carlo Villamonte — Software Developer &amp; AI Engineer</title>
-<meta name="description" content="Software developer and AI engineer. I build production AI agents and full-stack products — React, TypeScript, Firebase, C#/.NET, Python, Copilot Studio, Claude API and MCP." />
+<title>Jean Carlo Villamonte — AI Agent &amp; Automation Engineer</title>
+<meta name="description" content="AI agent and automation engineer in the Microsoft ecosystem: Copilot Studio, Power Automate and Microsoft 365. Builder of ORBIT at Accenture and founder of Montevo Studio." />
 <meta name="author" content="Jean Carlo Villamonte Murillo" />
 <meta name="theme-color" content="#0a0a0b" />
-<meta property="og:title" content="Jean Carlo Villamonte — Software Developer & AI Engineer" />
-<meta property="og:description" content="AI agents that run in production and full-stack products that real businesses use every day." />
+<meta property="og:title" content="Jean Carlo Villamonte — AI Agent & Automation Engineer" />
+<meta property="og:description" content="Copilot Studio agents, Power Automate integrations and business systems in production." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="work/montevo.jpg" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a0a0b'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='600' font-size='15' fill='%23f2f2f2'%3EJV%3C/text%3E%3C/svg%3E" />
@@ -274,6 +274,25 @@
   @keyframes blink { 50% { opacity: .3; } }
   @media (max-width: 480px) { .skill-doc { font-size: 9.5px; } .sd-body { gap: 2px; padding: 8px 10px; } }
 
+  .xp-group { margin: 14px 0 8px; font-family: var(--font-mono); font-size: 12px; color: var(--fg-faint); }
+  .xp-org + .xp-group { margin-top: 0; }
+
+  /* Montevo One pipeline: five steps lit in sequence */
+  .sd-step.p1, .sd-step.p2, .sd-step.p3, .sd-step.p4, .sd-step.p5 { animation-name: step5; animation-duration: 10s; }
+  .sd-step.p2 { animation-delay: 2s; } .sd-step.p3 { animation-delay: 4s; } .sd-step.p4 { animation-delay: 6s; } .sd-step.p5 { animation-delay: 8s; }
+  @keyframes step5 { 0%, 18% { background: var(--line); color: var(--fg); } 22%, 100% { background: transparent; } }
+
+  /* Clinic assistant chat: messages appear one by one, then the loop restarts */
+  .chat { position: absolute; inset: 7% 9%; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface); padding: 12px; display: flex; flex-direction: column; gap: 7px; overflow: hidden; font-size: 12px; line-height: 1.4; }
+  .chat-h { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 10px; color: var(--fg-faint); padding-bottom: 8px; border-bottom: 1px solid var(--line); margin-bottom: 2px; }
+  .msg { max-width: 82%; padding: 7px 10px; border-radius: 12px; opacity: 0; transform: translateY(6px); animation: chatin 12s var(--ease) infinite; }
+  .msg.in { align-self: flex-start; background: var(--bg-soft); border: 1px solid var(--line); color: var(--fg-muted); border-bottom-left-radius: 4px; }
+  .msg.out { align-self: flex-end; background: var(--fg); color: var(--bg); border-bottom-right-radius: 4px; }
+  .msg.sys { align-self: center; max-width: none; font-family: var(--font-mono); font-size: 10px; color: var(--fg-faint); padding: 2px 0; }
+  .m2 { animation-delay: 1.4s; } .m3 { animation-delay: 2.8s; } .m4 { animation-delay: 4.2s; } .m5 { animation-delay: 5.6s; }
+  @keyframes chatin { 0% { opacity: 0; transform: translateY(6px); } 5%, 70% { opacity: 1; transform: none; } 78%, 100% { opacity: 0; transform: none; } }
+  @media (max-width: 560px) { .chat { font-size: 10.5px; gap: 5px; padding: 9px; } .msg { padding: 5px 8px; } .chat .m1, .chat .m5 { display: none; } }
+
   /* ── More work (list) ───────────────────────────────────────── */
   .list { margin-top: 72px; border-top: 1px solid var(--line); }
   .row {
@@ -353,6 +372,7 @@
     *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
     .reveal, .line > span, .card-media, .card-media img { opacity: 1 !important; transform: none !important; filter: none !important; clip-path: none !important; }
     .ticket.go { display: none; }
+    .msg { opacity: 1 !important; transform: none !important; }
   }
 </style>
 </head>
@@ -388,26 +408,26 @@
     <div class="status reveal">
       <span class="avatar"><img src="profile.jpeg" alt="Jean Carlo Villamonte" /></span>
       <span class="live" aria-hidden="true"></span>
-      <span data-en>Software Developer &amp; AI Engineer · Open to remote, hybrid &amp; relocation</span>
-      <span data-es>Desarrollador de software e ingeniero de IA · Abierto a remoto, híbrido y reubicación</span>
+      <span data-en>AI Agent &amp; Automation Engineer · Copilot Studio · Power Automate · Open to remote roles</span>
+      <span data-es>Ingeniero de agentes de IA y automatización · Copilot Studio · Power Automate · Abierto a roles remotos</span>
     </div>
 
     <h1 id="headline">
       <span data-en>
         <span class="line"><span>I build AI agents</span></span>
-        <span class="line"><span>and products</span></span>
+        <span class="line"><span>and automations</span></span>
         <span class="line"><span class="muted">that ship.</span></span>
       </span>
       <span data-es>
         <span class="line"><span>Construyo agentes</span></span>
-        <span class="line"><span>de IA y productos</span></span>
+        <span class="line"><span>de IA y automatizaciones</span></span>
         <span class="line"><span class="muted">que se usan.</span></span>
       </span>
     </h1>
 
     <p class="hero-lede reveal" style="--d:500ms">
-      <span data-en>Software developer in Costa Rica. At <strong>Accenture</strong> I'm a Microsoft 365 expert consultant who also builds AI projects for the team — a multi-agent Copilot Studio agent and Copilot Cowork skills that automate internal processes. Independently I ship full-stack products — POS, e-invoicing, PWAs and web apps.</span>
-      <span data-es>Desarrollador de software en Costa Rica. En <strong>Accenture</strong> soy consultor experto en Microsoft 365 y además construyo proyectos de IA para el equipo: un agente multiagente en Copilot Studio y skills de Copilot Cowork que automatizan procesos internos. De forma independiente entrego productos full-stack: puntos de venta, facturación electrónica, PWAs y web apps.</span>
+      <span data-en>I take business needs from discovery to production in the Microsoft ecosystem. At <strong>Accenture</strong> I architected <strong>ORBIT</strong>, a multi-agent system in Copilot Studio connected to live systems through Power Automate. Through <strong>Montevo Studio</strong> I build systems for small businesses — an AI assistant for a medical clinic and an e-invoicing platform in production.</span>
+      <span data-es>Llevo necesidades de negocio desde el descubrimiento hasta producción en el ecosistema Microsoft. En <strong>Accenture</strong> diseñé y construí <strong>ORBIT</strong>, un sistema multiagente en Copilot Studio conectado a sistemas en vivo con Power Automate. Con <strong>Montevo Studio</strong> construyo sistemas para pequeños negocios: un asistente con IA para una clínica médica y una plataforma de facturación electrónica en producción.</span>
     </p>
 
     <div class="cta reveal" style="--d:620ms">
@@ -419,10 +439,10 @@
     </div>
 
     <div class="facts reveal" style="--d:760ms">
-      <div class="fact"><div class="k" data-en>Now</div><div class="k" data-es>Ahora</div><div class="v">M365 Expert @ Accenture</div></div>
-      <div class="fact"><div class="k">Stack</div><div class="v">React · TypeScript · C# · Python</div></div>
-      <div class="fact"><div class="k">AI</div><div class="v">Copilot Studio · Claude · MCP</div></div>
-      <div class="fact"><div class="k" data-en>Languages</div><div class="k" data-es>Idiomas</div><div class="v"><span data-en>English C1 · Spanish native</span><span data-es>Español nativo · Inglés C1</span></div></div>
+      <div class="fact"><div class="k" data-en>Now</div><div class="k" data-es>Ahora</div><div class="v">Copilot Studio @ Accenture</div></div>
+      <div class="fact"><div class="k" data-en>Automation</div><div class="k" data-es>Automatización</div><div class="v">Power Automate · Dataverse · APIs</div></div>
+      <div class="fact"><div class="k" data-en>Code</div><div class="k" data-es>Código</div><div class="v">TypeScript · C#/.NET · Python</div></div>
+      <div class="fact"><div class="k" data-en>Certified</div><div class="k" data-es>Certificado</div><div class="v">Claude Certified Associate</div></div>
     </div>
   </div>
 </section>
@@ -431,13 +451,101 @@
 <section id="work">
   <div class="wrap">
     <div class="eyebrow reveal"><span>01</span><span data-en>Selected work</span><span data-es>Trabajo seleccionado</span></div>
-    <h2 class="title reveal"><span data-en>Software that runs in production.</span><span data-es>Software que corre en producción.</span></h2>
-    <p class="lede reveal"><span data-en>AI systems and products I designed, built and shipped end to end.</span><span data-es>Sistemas de IA y productos que diseñé, construí y entregué de punta a punta.</span></p>
+    <h2 class="title reveal"><span data-en>Agents and systems in production.</span><span data-es>Agentes y sistemas en producción.</span></h2>
+    <p class="lede reveal"><span data-en>Enterprise AI agents at Accenture and custom business systems through Montevo Studio, designed, built and run end to end.</span><span data-es>Agentes de IA empresariales en Accenture y sistemas a la medida con Montevo Studio, diseñados, construidos y operados de punta a punta.</span></p>
 
     <div class="work-grid">
 
-      <!-- Copilot Cowork skills -->
+      <!-- ORBIT (Accenture) -->
       <article class="card reveal">
+        <div class="card-media">
+          <div class="panel" aria-hidden="true">
+            <svg viewBox="0 0 420 260">
+              <g class="edges">
+                <path id="e1" class="e" d="M210 130 C 150 130, 120 50, 70 50"/>
+                <path id="e2" class="e" d="M210 130 C 150 130, 120 130, 70 130"/>
+                <path id="e3" class="e" d="M210 130 C 150 130, 120 210, 70 210"/>
+                <path id="e4" class="e" d="M210 130 C 270 130, 300 50, 350 50"/>
+                <path id="e5" class="e" d="M210 130 C 270 130, 300 130, 350 130"/>
+                <path id="e6" class="e" d="M210 130 C 270 130, 300 210, 350 210"/>
+              </g>
+              <g>
+                <circle class="p" r="2.6"><animateMotion dur="3.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".4 0 .2 1"><mpath href="#e1"/></animateMotion></circle>
+                <circle class="p" r="2.6"><animateMotion dur="3.2s" begin="1.1s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .2 1"><mpath href="#e5"/></animateMotion></circle>
+                <circle class="p" r="2.6"><animateMotion dur="3.2s" begin="2.0s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .2 1"><mpath href="#e3"/></animateMotion></circle>
+                <circle class="p" r="2.6"><animateMotion dur="3.2s" begin="0.6s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .2 1"><mpath href="#e6"/></animateMotion></circle>
+              </g>
+              <rect class="n" x="10" y="34" width="110" height="32" rx="8"/><text class="t" x="65" y="54" text-anchor="middle">COMPANY RESEARCH</text>
+              <rect class="n" x="10" y="114" width="110" height="32" rx="8"/><text class="t" x="65" y="134" text-anchor="middle">SKU LOOKUP</text>
+              <rect class="n" x="10" y="194" width="110" height="32" rx="8"/><text class="t" x="65" y="214" text-anchor="middle">FORECAST</text>
+              <rect class="n" x="300" y="34" width="110" height="32" rx="8"/><text class="t" x="355" y="54" text-anchor="middle">EMAIL DRAFTER</text>
+              <rect class="n" x="300" y="114" width="110" height="32" rx="8"/><text class="t" x="355" y="134" text-anchor="middle">SCOPING</text>
+              <rect class="n" x="300" y="194" width="110" height="32" rx="8"/><text class="t" x="355" y="214" text-anchor="middle">OPPORTUNITY</text>
+              <rect class="n-main" x="160" y="106" width="100" height="48" rx="12"/>
+              <text class="t-main" x="210" y="127" text-anchor="middle">ORBIT</text>
+              <text class="t-main" x="210" y="141" text-anchor="middle" opacity=".6" font-size="8">SUPERVISOR</text>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <div>
+            <h3><span data-en>ORBIT — Multi-Agent System</span><span data-es>ORBIT — Sistema multiagente</span></h3>
+            <p><span data-en>Copilot Studio supervisor agent that classifies seller intent and delegates to 6+ specialized agents, connected to Dataverse, SharePoint, custom connectors and REST APIs (OAuth2 + Entra ID) with live data from Power Automate.</span><span data-es>Agente supervisor en Copilot Studio que clasifica la intención del vendedor y delega a más de 6 agentes especializados, conectado a Dataverse, SharePoint, conectores personalizados y APIs REST (OAuth2 + Entra ID) con datos en vivo de Power Automate.</span></p>
+            <div class="tags"><span class="tag">Copilot Studio</span><span class="tag">Power Automate</span><span class="tag">Dataverse</span><span class="tag">RAG</span></div>
+          </div>
+          <span class="yr">Accenture · 2026</span>
+        </div>
+      </article>
+
+      <!-- Montevo One -->
+      <article class="card reveal" style="--d:120ms">
+        <div class="card-media">
+          <div class="skill-doc" aria-hidden="true">
+            <div class="sd-bar"><i></i><i></i><i></i><span>montevo-one / invoice #001-00004218</span></div>
+            <div class="sd-body">
+              <div class="sd-step p1"><span>01</span><span data-en>Build electronic receipt (v4.4)</span><span data-es>Armar comprobante electrónico (v4.4)</span></div>
+              <div class="sd-step p2"><span>02</span><span data-en>Sign XML with the tax key</span><span data-es>Firmar el XML con la llave</span></div>
+              <div class="sd-step p3"><span>03</span><span data-en>Send · REST API + OAuth 2.0</span><span data-es>Enviar · API REST + OAuth 2.0</span></div>
+              <div class="sd-step p4"><span>04</span><span data-en>Retry · exponential backoff</span><span data-es>Reintento · backoff exponencial</span></div>
+              <div class="sd-step p5"><span>05</span><span data-en>Accepted by the tax authority ✓</span><span data-es>Aceptado por Hacienda ✓</span></div>
+              <div class="sd-run"><span class="ready-dot"></span> <span data-en>190+ tests passing · GitHub Actions</span><span data-es>190+ pruebas en verde · GitHub Actions</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div>
+            <h3>Montevo One — E-Invoicing Platform</h3>
+            <p><span data-en>Invoicing, inventory and purchasing in production, integrated with the Costa Rican tax authority through a REST API, OAuth 2.0 and signed XML — with duplicate-safe resending, row-level security and 190+ automated tests.</span><span data-es>Facturación, inventario y compras en producción, integrado con Hacienda mediante API REST, OAuth 2.0 y XML firmado, con reenvío sin duplicados, seguridad a nivel de fila y más de 190 pruebas automatizadas.</span></p>
+            <div class="tags"><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">CI/CD</span></div>
+          </div>
+          <span class="yr">Montevo Studio · 2026</span>
+        </div>
+      </article>
+
+      <!-- Clinic AI assistant -->
+      <article class="card reveal">
+        <div class="card-media">
+          <div class="chat" aria-hidden="true">
+            <div class="chat-h"><span>WhatsApp · Instagram · Messenger</span><span class="ready-dot"></span></div>
+            <div class="msg in m1">¿Tienen espacio el jueves para una valoración?</div>
+            <div class="msg out m2">¡Claro! El jueves hay espacio a las 10:00 a. m. o a las 3:00 p. m. ¿Cuál le queda mejor?</div>
+            <div class="msg in m3">A las 10, por favor.</div>
+            <div class="msg out m4">Listo, su cita quedó agendada para el jueves a las 10:00 a. m. ✓</div>
+            <div class="msg sys m5"><span data-en>Handed off to clinic staff when needed</span><span data-es>Pasa a una persona del equipo cuando hace falta</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div>
+            <h3><span data-en>AI Assistant for a Medical Clinic</span><span data-es>Asistente con IA para una clínica médica</span></h3>
+            <p><span data-en>Answers patients on WhatsApp, Instagram and Messenger from clinic-approved information, books appointments and hands off to a person when needed. Patient records with role-based permissions and access logs.</span><span data-es>Responde a pacientes en WhatsApp, Instagram y Messenger con información aprobada por la clínica, agenda citas y pasa a una persona cuando hace falta. Expedientes con permisos por rol y bitácora de accesos.</span></p>
+            <div class="tags"><span class="tag">AI agent</span><span class="tag">Human-in-the-loop</span><span class="tag">Supabase</span><span class="tag">Edge Functions</span></div>
+          </div>
+          <span class="yr">Montevo Studio · 2026</span>
+        </div>
+      </article>
+
+      <!-- Copilot Cowork skills -->
+      <article class="card reveal" style="--d:120ms">
         <div class="card-media">
           <div class="skill-doc" aria-hidden="true">
             <div class="sd-bar"><i></i><i></i><i></i><span>Copilot Cowork / skills / internal-automation</span></div>
@@ -456,49 +564,8 @@
         <div class="card-body">
           <div>
             <h3><span data-en>Copilot Cowork Skills</span><span data-es>Skills de Copilot Cowork</span></h3>
-            <p><span data-en>Accenture project: skills built in Microsoft Copilot Cowork within the organization to optimize internal processes and automate recurring work.</span><span data-es>Proyecto en Accenture: skills desarrolladas en Microsoft Copilot Cowork dentro de la organización para optimizar procesos internos y automatizar trabajo recurrente.</span></p>
+            <p><span data-en>Skills built in Microsoft Copilot Cowork within the organization to automate recurring internal work.</span><span data-es>Skills desarrolladas en Microsoft Copilot Cowork dentro de la organización para automatizar trabajo interno recurrente.</span></p>
             <div class="tags"><span class="tag">Copilot Cowork</span><span class="tag">Microsoft 365</span><span class="tag">Process automation</span></div>
-          </div>
-          <span class="yr">Accenture · 2026</span>
-        </div>
-      </article>
-
-      <!-- Multi-agent orchestration (Copilot Studio) -->
-      <article class="card reveal" style="--d:120ms">
-        <div class="card-media">
-          <div class="panel" aria-hidden="true">
-            <svg viewBox="0 0 420 260">
-              <g class="edges">
-                <path id="e1" class="e" d="M210 130 C 150 130, 120 50, 70 50"/>
-                <path id="e2" class="e" d="M210 130 C 150 130, 120 130, 70 130"/>
-                <path id="e3" class="e" d="M210 130 C 150 130, 120 210, 70 210"/>
-                <path id="e4" class="e" d="M210 130 C 270 130, 300 50, 350 50"/>
-                <path id="e5" class="e" d="M210 130 C 270 130, 300 130, 350 130"/>
-                <path id="e6" class="e" d="M210 130 C 270 130, 300 210, 350 210"/>
-              </g>
-              <g>
-                <circle class="p" r="2.6"><animateMotion dur="3.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".4 0 .2 1"><mpath href="#e1"/></animateMotion></circle>
-                <circle class="p" r="2.6"><animateMotion dur="3.2s" begin="1.1s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .2 1"><mpath href="#e5"/></animateMotion></circle>
-                <circle class="p" r="2.6"><animateMotion dur="3.2s" begin="2.0s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .2 1"><mpath href="#e3"/></animateMotion></circle>
-                <circle class="p" r="2.6"><animateMotion dur="3.2s" begin="0.6s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".4 0 .2 1"><mpath href="#e6"/></animateMotion></circle>
-              </g>
-              <rect class="n" x="10" y="34" width="110" height="32" rx="8"/><text class="t" x="65" y="54" text-anchor="middle">RESEARCHER</text>
-              <rect class="n" x="10" y="114" width="110" height="32" rx="8"/><text class="t" x="65" y="134" text-anchor="middle">SKU &amp; LICENSING</text>
-              <rect class="n" x="10" y="194" width="110" height="32" rx="8"/><text class="t" x="65" y="214" text-anchor="middle">FORECAST</text>
-              <rect class="n" x="300" y="34" width="110" height="32" rx="8"/><text class="t" x="355" y="54" text-anchor="middle">EMAIL DRAFTER</text>
-              <rect class="n" x="300" y="114" width="110" height="32" rx="8"/><text class="t" x="355" y="134" text-anchor="middle">SCOPE AGENT</text>
-              <rect class="n" x="300" y="194" width="110" height="32" rx="8"/><text class="t" x="355" y="214" text-anchor="middle">OPPORTUNITY</text>
-              <rect class="n-main" x="160" y="106" width="100" height="48" rx="12"/>
-              <text class="t-main" x="210" y="127" text-anchor="middle">ORCHESTRATOR</text>
-              <text class="t-main" x="210" y="141" text-anchor="middle" opacity=".6" font-size="8">SUPERVISOR</text>
-            </svg>
-          </div>
-        </div>
-        <div class="card-body">
-          <div>
-            <h3><span data-en>Multi-Agent Orchestration Agent</span><span data-es>Agente de orquestación multiagente</span></h3>
-            <p><span data-en>Accenture project built in Copilot Studio: a supervisor agent routes each request to 6+ specialized agents — research, SKU &amp; licensing, forecasting, scoping, email — grounded on SharePoint with live data via Power Automate.</span><span data-es>Proyecto en Accenture construido en Copilot Studio: un agente supervisor enruta cada solicitud a más de 6 agentes especializados —investigación, SKU y licencias, forecast, alcance, correos— con RAG sobre SharePoint y datos en vivo vía Power Automate.</span></p>
-            <div class="tags"><span class="tag">Copilot Studio</span><span class="tag">Power Automate</span><span class="tag">RAG</span><span class="tag">YAML</span></div>
           </div>
           <span class="yr">Accenture · 2026</span>
         </div>
@@ -526,38 +593,12 @@
         <div class="card-body">
           <div>
             <h3>La Vera Pizza — Real-Time POS</h3>
-            <p><span data-en>Custom point-of-sale for a pizzeria: multi-cashier checkout, live kitchen display, split bills, SINPE Móvil and owner dashboards.</span><span data-es>Punto de venta a la medida para una pizzería: varios cajeros, pantalla de cocina en vivo, cuentas divididas, SINPE Móvil y dashboards para el dueño.</span></p>
+            <p><span data-en>The system a restaurant uses every day to keep its register, tables and kitchen in sync: multi-cashier checkout, live kitchen display and owner dashboards.</span><span data-es>El sistema que un restaurante usa todos los días para sincronizar caja, mesas y cocina: varios cajeros, pantalla de cocina en vivo y dashboards para el dueño.</span></p>
             <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Firebase</span><span class="tag">Tailwind</span></div>
           </div>
-          <span class="yr">2025</span>
+          <span class="yr">Montevo Studio · 2025</span>
         </div>
       </article>
-
-      <!-- Ranger SWAT -->
-      <a class="card reveal" style="--d:120ms" href="https://ranger-swat.app/" target="_blank" rel="noopener">
-        <div class="card-media"><img src="work/ranger.jpg" alt="Ranger SWAT e-invoicing app" loading="lazy" /></div>
-        <div class="card-body">
-          <div>
-            <h3>Ranger SWAT — E-Invoicing App <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></h3>
-            <p><span data-en>Mobile-first electronic invoicing for Costa Rica's Hacienda: receipts on schema v4.4 with the official CABYS catalog, installable as a PWA.</span><span data-es>Facturación electrónica desde el celular para Hacienda: comprobantes v4.4 con el catálogo CABYS oficial, instalable como PWA.</span></p>
-            <div class="tags"><span class="tag">PWA</span><span class="tag">E-invoicing v4.4</span><span class="tag">CABYS</span></div>
-          </div>
-          <span class="yr">2026</span>
-        </div>
-      </a>
-
-      <!-- D_Rabbit -->
-      <a class="card reveal" href="https://d-rabbit.online/" target="_blank" rel="noopener">
-        <div class="card-media"><img src="work/drabbit.jpg" alt="D_Rabbit artist portfolio" loading="lazy" /></div>
-        <div class="card-body">
-          <div>
-            <h3>D_Rabbit — Artist Portfolio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></h3>
-            <p><span data-en>Bilingual interactive portfolio for a comic artist: terminal-style boot sequence, categorized archive, commissions, radio and sound effects.</span><span data-es>Portafolio interactivo bilingüe para un artista de cómics: arranque tipo terminal, archivo por categorías, comisiones, radio y efectos de sonido.</span></p>
-            <div class="tags"><span class="tag">Web</span><span class="tag">i18n</span><span class="tag">Interaction design</span></div>
-          </div>
-          <span class="yr">2026</span>
-        </div>
-      </a>
 
       <!-- Talenta -->
       <a class="card reveal" style="--d:120ms" href="https://talentaapp.com/" target="_blank" rel="noopener">
@@ -577,18 +618,28 @@
     <!-- More work -->
     <div class="list">
       <div class="row reveal">
-        <h4><span data-en>Claude Code &amp; MCP environment</span><span data-es>Entorno Claude Code y MCP</span></h4>
-        <p><span data-en>Claude Code on macOS and Windows connected to a custom Model Context Protocol server for image generation.</span><span data-es>Claude Code en macOS y Windows conectado a un servidor MCP propio para generación de imágenes.</span></p>
-        <span class="meta">MCP · 2026</span>
+        <h4><span data-en>M365 licensing &amp; sales agents</span><span data-es>Agentes de licencias M365 y ventas</span></h4>
+        <p><span data-en>A licensing agent in two editions (Copilot Studio and Microsoft 365 Copilot) grounded in SharePoint, and a sales agent that automates product lookup, forecasts and ticketing for three inside sales roles.</span><span data-es>Un agente de licencias en dos ediciones (Copilot Studio y Microsoft 365 Copilot) con conocimiento de SharePoint, y un agente de ventas que automatiza búsqueda de productos, forecast y tickets para tres roles de ventas.</span></p>
+        <span class="meta">Accenture · 2026</span>
       </div>
+      <a class="row reveal" href="https://ranger-swat.app/" target="_blank" rel="noopener">
+        <h4>Ranger SWAT</h4>
+        <p><span data-en>E-invoicing for an auto-parts store, from the phone or the computer — one of the businesses running on Montevo One.</span><span data-es>Facturación electrónica para una tienda de repuestos, desde el celular o la computadora: uno de los negocios que corren en Montevo One.</span></p>
+        <span class="meta">Montevo One · 2026 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <a class="row reveal" href="https://d-rabbit.online/" target="_blank" rel="noopener">
+        <h4>D_Rabbit</h4>
+        <p><span data-en>Bilingual interactive portfolio for a comic artist, with a terminal-style intro, archive, commissions and radio.</span><span data-es>Portafolio interactivo bilingüe para un artista de cómics, con intro tipo terminal, archivo, comisiones y radio.</span></p>
+        <span class="meta">Web · 2026 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
       <div class="row reveal">
-        <h4><span data-en>Interactive invitation &amp; RSVP</span><span data-es>Invitación interactiva y RSVP</span></h4>
-        <p><span data-en>Single-file web invitation with countdown, maps and a WhatsApp RSVP flow that logs every reply to Google Sheets.</span><span data-es>Invitación web de un solo archivo con cuenta regresiva, mapas y confirmación por WhatsApp que guarda cada respuesta en Google Sheets.</span></p>
-        <span class="meta">Apps Script · 2026</span>
+        <h4><span data-en>Claude Code &amp; MCP environment</span><span data-es>Entorno Claude Code y MCP</span></h4>
+        <p><span data-en>Claude Code on macOS and Windows connected to a Model Context Protocol server that generates images through an external model API.</span><span data-es>Claude Code en macOS y Windows conectado a un servidor MCP que genera imágenes mediante la API de un modelo externo.</span></p>
+        <span class="meta">MCP · 2026</span>
       </div>
       <a class="row reveal" href="https://montevostudio.com/" target="_blank" rel="noopener">
         <h4>montevostudio.com</h4>
-        <p><span data-en>More of my web, app and e-invoicing projects.</span><span data-es>Más de mis proyectos web, apps y facturación electrónica.</span></p>
+        <p><span data-en>My studio: more business systems, websites and e-invoicing projects.</span><span data-es>Mi estudio: más sistemas para negocios, websites y proyectos de facturación electrónica.</span></p>
         <span class="meta"><span data-en>See all</span><span data-es>Ver todo</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </a>
     </div>
@@ -599,25 +650,33 @@
 <section id="experience">
   <div class="wrap">
     <div class="eyebrow reveal"><span>02</span><span data-en>Experience</span><span data-es>Experiencia</span></div>
-    <h2 class="title reveal"><span data-en>From code to production.</span><span data-es>Del código a producción.</span></h2>
+    <h2 class="title reveal"><span data-en>From discovery to production.</span><span data-es>Del descubrimiento a producción.</span></h2>
 
     <div class="xp">
       <div class="xp-item reveal">
         <div class="xp-when">09/2025 — <span data-en>Now</span><span data-es>Hoy</span></div>
         <div>
-          <h3 class="xp-role">CSM | Microsoft Expert Technology Consultant</h3>
+          <h3 class="xp-role">Microsoft Expert Technology Consultant (CSM)</h3>
           <p class="xp-org">Accenture · Heredia, Costa Rica</p>
+          <p class="xp-group" data-en>AI agents and automation</p><p class="xp-group" data-es>Agentes de IA y automatización</p>
           <ul>
-            <li data-en>Expert consultant for enterprise <strong>Microsoft 365</strong> environments: troubleshooting complex issues, optimizing deployments and guiding clients through best practices across M365, Azure and Dynamics 365.</li>
-            <li data-es>Consultor experto en entornos empresariales de <strong>Microsoft 365</strong>: resolución de incidencias complejas, optimización de despliegues y guía en buenas prácticas en M365, Azure y Dynamics 365.</li>
-            <li data-en>Main post-sales technical contact: current-state assessments, requirements, licensing optimization, renewals and expansion.</li>
-            <li data-es>Punto de contacto técnico post-venta: evaluación del estado actual, requerimientos, optimización de licencias, renovaciones y expansión.</li>
-            <li data-en><strong>Project:</strong> built a multi-agent orchestration agent in Copilot Studio — a supervisor routes requests to 6+ specialized agents (research, SKU &amp; licensing, forecasting, scoping, email), grounded with RAG and live Power Automate data.</li>
-            <li data-es><strong>Proyecto:</strong> construí un agente de orquestación multiagente en Copilot Studio: un supervisor enruta solicitudes a más de 6 agentes especializados (investigación, SKU y licencias, forecast, alcance, correos), con RAG y datos en vivo de Power Automate.</li>
-            <li data-en><strong>Project:</strong> building skills in Microsoft Copilot Cowork within the organization to optimize internal processes and automate recurring work.</li>
-            <li data-es><strong>Proyecto:</strong> desarrollo skills en Microsoft Copilot Cowork dentro de la organización para optimizar procesos internos y automatizar trabajo recurrente.</li>
-            <li data-en>Led AI and Copilot training for new joiners and internal teams, with Microsoft 365 Copilot agent demos for client workshops.</li>
-            <li data-es>Impartí capacitaciones de IA y Copilot a nuevos ingresos y equipos internos, con demos de agentes de Microsoft 365 Copilot para talleres con clientes.</li>
+            <li data-en><strong>ORBIT:</strong> architected and built a Copilot Studio supervisor agent that delegates to 6+ specialized agents for research, SKU lookup, email drafting, forecasting, scoping and opportunity guidance.</li>
+            <li data-es><strong>ORBIT:</strong> diseñé y construí un agente supervisor en Copilot Studio que delega a más de 6 agentes especializados para investigación, búsqueda de SKU, redacción de correos, forecast, alcance y oportunidades.</li>
+            <li data-en><strong>Integrations:</strong> connected agents to Dataverse, SharePoint, standard and custom connectors, and REST APIs authenticated with OAuth2 and Entra ID, with Power Automate flows supplying live data.</li>
+            <li data-es><strong>Integraciones:</strong> conecté agentes a Dataverse, SharePoint, conectores estándar y personalizados, y APIs REST con OAuth2 y Entra ID, con flujos de Power Automate que aportan datos en vivo.</li>
+            <li data-en><strong>Right platform per use case:</strong> a Microsoft 365 licensing agent in two editions (Copilot Studio and M365 Copilot), with instructions compacted to the 7,000-character limit; and a sales agent for three inside sales roles.</li>
+            <li data-es><strong>La plataforma correcta para cada caso:</strong> un agente de licencias de Microsoft 365 en dos ediciones (Copilot Studio y M365 Copilot), con instrucciones compactadas al límite de 7,000 caracteres, y un agente de ventas para tres roles.</li>
+            <li data-en><strong>Reliability:</strong> fixed output schemas, closed-list inputs, knowledge-gap escalation and rule-conflict resolution; ALM across sandbox and production, including fixing a failing Power Automate integration and tracing Copilot credit consumption.</li>
+            <li data-es><strong>Confiabilidad:</strong> salidas con estructura fija, entradas de lista cerrada, escalamiento por vacíos de conocimiento y resolución de conflictos de reglas; ALM entre sandbox y producción, incluida la corrección de una integración de Power Automate y el análisis del consumo de créditos de Copilot.</li>
+            <li data-en><strong>Internal automation:</strong> develop Copilot Cowork skills that automate recurring work.</li>
+            <li data-es><strong>Automatización interna:</strong> desarrollo skills de Copilot Cowork que automatizan trabajo recurrente.</li>
+          </ul>
+          <p class="xp-group" data-en>Discovery and client delivery</p><p class="xp-group" data-es>Descubrimiento y entrega al cliente</p>
+          <ul>
+            <li data-en>Main post-sales technical contact for enterprise clients adopting Microsoft 365, Azure and Dynamics 365: stakeholder interviews, requirements and licensing recommendations.</li>
+            <li data-es>Contacto técnico post-venta principal para clientes empresariales que adoptan Microsoft 365, Azure y Dynamics 365: entrevistas, requerimientos y recomendaciones de licenciamiento.</li>
+            <li data-en>Build and present Microsoft 365 Copilot agent demos in client workshops; train new joiners and internal teams on AI and Copilot.</li>
+            <li data-es>Construyo y presento demos de agentes de Microsoft 365 Copilot en talleres con clientes; capacito a nuevos ingresos y equipos internos en IA y Copilot.</li>
           </ul>
         </div>
       </div>
@@ -625,13 +684,17 @@
       <div class="xp-item reveal">
         <div class="xp-when">2025 — <span data-en>Now</span><span data-es>Hoy</span></div>
         <div>
-          <h3 class="xp-role"><span data-en>Independent Software Developer</span><span data-es>Desarrollador de software independiente</span></h3>
-          <p class="xp-org"><span data-en>Freelance · </span><span data-es>Freelance · </span><a href="https://montevostudio.com/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">montevostudio.com</a></p>
+          <h3 class="xp-role"><span data-en>Founder &amp; Software Developer</span><span data-es>Fundador y desarrollador de software</span></h3>
+          <p class="xp-org"><a href="https://montevostudio.com/" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">Montevo Studio</a> · <span data-en>Freelance · Costa Rica</span><span data-es>Freelance · Costa Rica</span></p>
           <ul>
-            <li data-en>Built a real-time restaurant POS with a live kitchen display and dashboards (React, TypeScript, Firebase).</li>
-            <li data-es>Construí un punto de venta en tiempo real con pantalla de cocina y dashboards (React, TypeScript, Firebase).</li>
-            <li data-en>Shipped an e-invoicing PWA for Hacienda v4.4, a personal-finance app with an admin system, and interactive web experiences.</li>
-            <li data-es>Entregué una PWA de facturación electrónica para Hacienda v4.4, una app de finanzas personales con sistema administrativo y experiencias web interactivas.</li>
+            <li data-en>Design, build and run custom business systems as sole developer, from discovery and scoping to deployment and support — React, TypeScript, Supabase (PostgreSQL, Edge Functions), Firebase and Cloudflare.</li>
+            <li data-es>Diseño, construyo y opero sistemas a la medida como único desarrollador, del descubrimiento y el alcance hasta el despliegue y el soporte: React, TypeScript, Supabase (PostgreSQL, Edge Functions), Firebase y Cloudflare.</li>
+            <li data-en><strong>AI assistant for a medical clinic</strong> that answers WhatsApp, Instagram and Messenger, books appointments and hands off to a person; role-based patient records with access logs.</li>
+            <li data-es><strong>Asistente con IA para una clínica médica</strong> que responde WhatsApp, Instagram y Messenger, agenda citas y pasa a una persona; expedientes con permisos por rol y bitácora de accesos.</li>
+            <li data-en><strong>Montevo One:</strong> e-invoicing, inventory and purchasing platform in production, integrated with the Costa Rican tax authority (REST API, OAuth 2.0, signed XML), with retries, row-level security and 190+ automated tests in GitHub Actions.</li>
+            <li data-es><strong>Montevo One:</strong> plataforma de facturación electrónica, inventario y compras en producción, integrada con Hacienda (API REST, OAuth 2.0, XML firmado), con reintentos, seguridad a nivel de fila y más de 190 pruebas automatizadas en GitHub Actions.</li>
+            <li data-en>Real-time point of sale a restaurant uses daily to sync its register, tables and kitchen.</li>
+            <li data-es>Punto de venta en tiempo real que un restaurante usa a diario para sincronizar caja, mesas y cocina.</li>
           </ul>
         </div>
       </div>
@@ -642,8 +705,8 @@
           <h3 class="xp-role">Junior Networking Agent</h3>
           <p class="xp-org">Foundever · Heredia, Costa Rica</p>
           <ul>
-            <li data-en>Diagnosed and resolved connectivity and networking incidents end to end within target response times.</li>
-            <li data-es>Diagnostiqué y resolví de punta a punta incidentes de conectividad y redes dentro de los tiempos objetivo.</li>
+            <li data-en>Diagnosed and resolved connectivity, router and wireless incidents end to end within target response times.</li>
+            <li data-es>Diagnostiqué y resolví de punta a punta incidentes de conectividad, routers y redes inalámbricas dentro de los tiempos objetivo.</li>
           </ul>
         </div>
       </div>
@@ -651,13 +714,13 @@
       <div class="xp-item reveal">
         <div class="xp-when">05/2024 — 03/2025</div>
         <div>
-          <h3 class="xp-role">Quality Assurance Engineer &amp; Laboratory Tech</h3>
+          <h3 class="xp-role">Quality Assurance Engineer &amp; Laboratory Technician</h3>
           <p class="xp-org">HCLTech · Heredia, Costa Rica</p>
           <ul>
-            <li data-en>Functional, regression and performance testing for Xbox titles; tracked and verified defects across builds.</li>
-            <li data-es>Pruebas funcionales, de regresión y de rendimiento para títulos de Xbox; seguimiento y verificación de defectos entre builds.</li>
-            <li data-en>Ran the test lab: consoles, hardware, test environments and inventory.</li>
-            <li data-es>Administré el laboratorio de pruebas: consolas, hardware, entornos de prueba e inventario.</li>
+            <li data-en>Functional, regression and performance tests on Xbox console titles; logged, tracked and validated defects across builds.</li>
+            <li data-es>Pruebas funcionales, de regresión y de rendimiento en títulos de Xbox; registro, seguimiento y validación de defectos entre builds.</li>
+            <li data-en>Ran the testing lab: test environments, consoles, hardware and inventory.</li>
+            <li data-es>Administré el laboratorio de pruebas: entornos, consolas, hardware e inventario.</li>
           </ul>
         </div>
       </div>
@@ -668,10 +731,10 @@
           <h3 class="xp-role">Software Developer</h3>
           <p class="xp-org">SuFactura Fácil · Alajuela, Costa Rica</p>
           <ul>
-            <li data-en>Developed and maintained <strong>C#/.NET</strong> features for an electronic invoicing platform under regulatory compliance.</li>
-            <li data-es>Desarrollé y mantuve funcionalidades en <strong>C#/.NET</strong> para una plataforma de facturación electrónica bajo cumplimiento regulatorio.</li>
-            <li data-en>Fixed defects, ran functional tests and optimized code for stability, security and performance.</li>
-            <li data-es>Corregí defectos, ejecuté pruebas funcionales y optimicé código para estabilidad, seguridad y rendimiento.</li>
+            <li data-en>Developed and maintained <strong>C#/.NET</strong> features for an electronic invoicing platform under technical and regulatory compliance requirements.</li>
+            <li data-es>Desarrollé y mantuve funcionalidades en <strong>C#/.NET</strong> para una plataforma de facturación electrónica bajo requisitos técnicos y regulatorios.</li>
+            <li data-en>Analyzed requirements, fixed defects, tested and optimized code, and supported integrations in production.</li>
+            <li data-es>Analicé requerimientos, corregí defectos, probé y optimicé código, y di soporte a integraciones en producción.</li>
           </ul>
         </div>
       </div>
@@ -685,10 +748,10 @@
     <div class="eyebrow reveal"><span>03</span><span>Stack</span></div>
     <h2 class="title reveal"><span data-en>Tools I ship with.</span><span data-es>Herramientas con las que entrego.</span></h2>
     <div class="stack">
-      <div class="reveal"><h4>Frontend</h4><ul><li>React</li><li>TypeScript</li><li>JavaScript</li><li>Tailwind CSS</li><li>HTML / CSS</li><li>PWAs</li></ul></div>
-      <div class="reveal" style="--d:80ms"><h4>Backend &amp; data</h4><ul><li>C# / .NET</li><li>Python</li><li>Firebase</li><li>REST APIs</li><li>Google Apps Script</li><li>Git / GitHub</li></ul></div>
-      <div class="reveal" style="--d:160ms"><h4><span data-en>AI engineering</span><span data-es>Ingeniería de IA</span></h4><ul><li>Copilot Studio</li><li>M365 Copilot · Copilot Cowork</li><li>Claude API · Claude Code</li><li>Model Context Protocol</li><li>RAG · Multi-agent</li><li>Prompt &amp; context eng.</li></ul></div>
-      <div class="reveal" style="--d:240ms"><h4>Cloud</h4><ul><li>Microsoft Azure</li><li>Microsoft 365</li><li>Power Automate</li><li>SharePoint</li><li>Entra ID</li><li>Dynamics 365</li></ul></div>
+      <div class="reveal"><h4><span data-en>AI agents</span><span data-es>Agentes de IA</span></h4><ul><li>Copilot Studio</li><li>M365 Copilot agents</li><li>Copilot Cowork skills</li><li>Multi-agent orchestration</li><li>RAG · Guardrails</li><li>Claude API · Claude Code</li></ul></div>
+      <div class="reveal" style="--d:80ms"><h4><span data-en>Automation &amp; integration</span><span data-es>Automatización e integración</span></h4><ul><li>Power Automate · Power Apps</li><li>Dataverse</li><li><span data-en>Custom connectors</span><span data-es>Conectores personalizados</span></li><li>REST APIs · OAuth2</li><li>Entra ID app integration</li><li>MCP · ALM</li></ul></div>
+      <div class="reveal" style="--d:160ms"><h4><span data-en>Development</span><span data-es>Desarrollo</span></h4><ul><li>TypeScript · React</li><li>C# / .NET</li><li>Python</li><li>PostgreSQL · Supabase</li><li>Firebase</li><li>GitHub Actions (CI/CD)</li></ul></div>
+      <div class="reveal" style="--d:240ms"><h4><span data-en>Microsoft cloud</span><span data-es>Nube Microsoft</span></h4><ul><li>SharePoint · Teams · Exchange</li><li>Azure · Dynamics 365</li><li>Entra ID · Conditional Access</li><li>DLP · Purview</li><li>Responsible AI</li><li><span data-en>Licensing &amp; adoption</span><span data-es>Licenciamiento y adopción</span></li></ul></div>
     </div>
   </div>
 </section>
@@ -701,10 +764,10 @@
       <div>
         <h2 class="title reveal"><span data-en>The full path, not just the code.</span><span data-es>Todo el recorrido, no solo el código.</span></h2>
         <div class="reveal">
-          <p data-en>I started writing <strong>C#/.NET</strong> for a regulated e-invoicing platform, then spent time in <strong>QA</strong> on Xbox titles and in <strong>network support</strong>. That path taught me how software breaks — and how to build it so it doesn't.</p>
-          <p data-es>Empecé escribiendo <strong>C#/.NET</strong> para una plataforma regulada de facturación electrónica y después pasé por <strong>QA</strong> en títulos de Xbox y <strong>soporte de redes</strong>. Ese camino me enseñó cómo se rompe el software y cómo construirlo para que no pase.</p>
-          <p data-en>Today I'm a <strong>Microsoft 365</strong> expert consultant at Accenture, where I also build <strong>agentic AI</strong> projects for the team, and independently I ship <strong>full-stack products</strong> for real businesses. I care about clear architecture, instructions treated as code, grounded answers and guardrails by design.</p>
-          <p data-es>Hoy soy consultor experto en <strong>Microsoft 365</strong> en Accenture, donde también construyo proyectos de <strong>IA agéntica</strong> para el equipo, y de forma independiente entrego <strong>productos full-stack</strong> para negocios reales. Me importa una arquitectura clara, tratar las instrucciones como código, respuestas fundamentadas y guardrails desde el diseño.</p>
+          <p data-en>I started writing <strong>C#/.NET</strong> for a regulated e-invoicing platform, then spent time in <strong>QA</strong> on Xbox titles and in <strong>network support</strong>. That path taught me how systems break and how to trace a problem to its root cause.</p>
+          <p data-es>Empecé escribiendo <strong>C#/.NET</strong> para una plataforma regulada de facturación electrónica y después pasé por <strong>QA</strong> en títulos de Xbox y <strong>soporte de redes</strong>. Ese camino me enseñó cómo fallan los sistemas y cómo llegar a la causa raíz de un problema.</p>
+          <p data-en>Today I build <strong>AI agents and automation</strong> in the Microsoft ecosystem at Accenture, working directly with enterprise clients on requirements, workshops, demos and adoption. Through <strong>Montevo Studio</strong> I build and run custom systems for small businesses. I care about clear architecture, grounded answers, predictable guardrails and software that keeps working in production.</p>
+          <p data-es>Hoy construyo <strong>agentes de IA y automatización</strong> en el ecosistema Microsoft en Accenture, trabajando directo con clientes empresariales en requerimientos, talleres, demos y adopción. Con <strong>Montevo Studio</strong> construyo y opero sistemas a la medida para pequeños negocios. Me importa una arquitectura clara, respuestas fundamentadas, guardrails predecibles y software que siga funcionando en producción.</p>
         </div>
       </div>
       <div class="portrait reveal" style="--d:120ms"><img id="portrait" src="profile.jpeg" alt="Portrait of Jean Carlo Villamonte" loading="lazy" /></div>
@@ -717,12 +780,14 @@
   <div class="wrap">
     <div class="eyebrow reveal"><span>05</span><span data-en>Certifications</span><span data-es>Certificaciones</span></div>
     <div class="certs">
+      <div class="cert reveal"><span>Claude Certified Associate – Foundations (CCAO-F) — Anthropic</span><span>11/2026</span></div>
       <div class="cert reveal"><span>Reinvention with Agentic AI — Accenture</span><span>04/2026</span></div>
-      <div class="cert reveal"><span>Dynamics 365 Fundamentals (MB-910)</span><span>12/2025</span></div>
-      <div class="cert reveal"><span>Azure Fundamentals (AZ-900)</span><span>11/2025</span></div>
-      <div class="cert reveal"><span>Microsoft 365 Fundamentals (MS-900)</span><span>10/2025</span></div>
+      <div class="cert reveal"><span>Dynamics 365 Fundamentals (MB-910) — Microsoft</span><span>12/2025</span></div>
+      <div class="cert reveal"><span>Azure Fundamentals (AZ-900) — Microsoft</span><span>11/2025</span></div>
+      <div class="cert reveal"><span>Microsoft 365 Fundamentals (MS-900) — Microsoft</span><span>10/2025</span></div>
+      <div class="cert reveal"><span><span data-en>AI Agent Builder Associate (AB-620) · Copilot and Agent Administration Fundamentals (AB-900)</span><span data-es>AI Agent Builder Associate (AB-620) · Copilot and Agent Administration Fundamentals (AB-900)</span></span><span data-en>In progress</span><span data-es>En curso</span></div>
     </div>
-    <p class="academy reveal"><b>Anthropic Academy · 2026</b> — Building with the Claude API · Claude Platform 101 · Introduction to MCP · MCP: Advanced Topics · Claude Code in Action · Agent Skills · Subagents · Deploying Claude Enterprise · AI Fluency · AI Capabilities and Limitations · Claude 101</p>
+    <p class="academy reveal"><b>Anthropic Academy · 2026</b> — Building with the Claude API · Model Context Protocol (Introduction and Advanced Topics) · Claude Code in Action · Agent Skills · Subagents · Deploying Claude Enterprise with Confidence</p>
   </div>
 </section>
 
@@ -749,7 +814,7 @@
 <footer>
   <div class="wrap foot mono">
     <span>© 2026 Jean Carlo Villamonte Murillo</span>
-    <span>Heredia, Costa Rica</span>
+    <span>Heredia, Costa Rica · UTC-6</span>
   </div>
 </footer>
 

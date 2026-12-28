@@ -2,7 +2,7 @@
 
 # Jean Carlo Villamonte — Portfolio
 
-**Software Developer & AI Engineer · Microsoft 365 Expert Consultant @ Accenture**
+**AI Agent & Automation Engineer · Copilot Studio · Power Automate · Microsoft 365**
 
 [**je4nca.github.io/personal-portfolio**](https://je4nca.github.io/personal-portfolio/)
 
@@ -10,7 +10,7 @@
 
 ---
 
-My personal portfolio: selected work, experience, stack and certifications, in English and Spanish.
+My personal portfolio: ORBIT and other Copilot Studio agents built at Accenture, systems built through Montevo Studio (Montevo One, an AI assistant for a medical clinic, a real-time POS), plus experience, stack and certifications — in English and Spanish.
 
 ## Highlights
 
